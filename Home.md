@@ -8,6 +8,9 @@ Design of the circuit
 
 https://www.digikey.ca/product-detail/en/carling-technologies/172/432-1208-ND/696603
 
+https://forum.arduino.cc/index.php?topic=63651.0
+
+
 
 
 
